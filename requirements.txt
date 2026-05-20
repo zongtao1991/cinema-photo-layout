@@ -1,0 +1,18 @@
+# 电影感叙事组图 - 自动排版生成引擎
+# Cinematic Layout Engine - Requirements
+# ==============================================
+
+# 后端依赖 - Python
+# 安装命令: pip install -r requirements.txt
+
+fastapi>=0.100.0
+uvicorn>=0.23.0
+pillow>=10.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-multipart>=0.0.6
+aiofiles>=23.0.0
+numpy>=1.24.0
+
+# 前端不需要额外依赖，直接在浏览器中运行 index.html 即可
+# 或使用本地 Web 服务器预览
